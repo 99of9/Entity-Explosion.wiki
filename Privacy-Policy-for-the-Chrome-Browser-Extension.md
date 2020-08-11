@@ -23,7 +23,7 @@ The only pieces of user-generated information that are transmitted to Third-Part
 1. the URL of the website you have open in your tab when you click the extension icon. 
 
 ### Third-Party Service Providers 
-This data is sent only in API calls to the Wikidata Query Service, a public and automated service run by the Wikimedia Foundation, and to other APIs also run by the Wikimedia Foundation. You can find out more about the Wikidata Query Service at: https://www.mediawiki.org/wiki/Wikidata_Query_Service/User_Manual. Entity Explosion is not affiliated with the Wikimedia Foundation or with Wikidata, and does not control what is collected or stored by that service.
+This data is sent only in API calls to the Wikidata Query Service, a public and automated service run by the Wikimedia Foundation, and to other APIs also run by the Wikimedia Foundation. These API calls are made over secure HTTPS connections. You can find out more about the Wikidata Query Service at: https://www.mediawiki.org/wiki/Wikidata_Query_Service/User_Manual. Entity Explosion is not affiliated with the Wikimedia Foundation or with Wikidata, and does not control what is collected or stored by that service.
 
 ## THIRD-PARTY WEBSITES
 
